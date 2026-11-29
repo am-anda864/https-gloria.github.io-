@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<main>
+  <h3> <p> MY MOVIES AND PICTURES </p></h3>
+  <section class="card">
+  <h2>Movie Posters</h2>
+  <html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5 Column Image Boxes</title>
+  <style>
+    .card {
+      background: #ffffff;
+      border: 1px solid #dddddd;
+      border-radius: 2px;
+      padding: 7px;
+      max-width: 400px;
+      margin: 7px auto;
+    }
+
+    .flex-5 {
+      display: flexbox;
+      flexbox-display : ; repeat(5, 1fr); /* 1 equal columns */
+      gap : 3px; /* Space between boxes */
+    }
+
+    .box {
+      border: 1px solid #cccccc;
+      border-radius: 8px;
+      padding: 8px;
+      background-color: #f9f9f9;
+      text-align: center;
+    }
+
+    .box img {
+      width: 60%;
+      height: 80px; /* Keeps all 5 boxes uniform */
+      object-fit: cover; /* Crops cleanly without stretching */
+      display: block;
+      border-radius: 2px;
+    }
+
+    /* Adjusts on smaller screens so boxes don't get squished */
+    @media (max-width: 400px) {
+      .grid-5 {
+        flex-direction: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="image-flex-2">
+    <img src="images/movies/CLa.img.jpeg" alt="Movie 1" >
+    <img src="images/movies/F4.img.jpeg" alt="Movie 2">
+    <img src="images/movies/img.1.jpeg" alt="Movie 3">
+    <img src="images/movies/Si.img.jpeg" alt="Movie 4">
+    <img src="images/movies/OPP.img.jpeg" alt="Movie 5">
+  </div>
+</section>
+  <h2>My Top 5 Movies</h2>
+  <ol>
+    <li><strong>Welcome waikiki (2018)</strong>: its all about comedy and drama.</li>
+    <li><strong>The sistas (2019)</strong>: It explains on matters affecting recent families ...</li>
+    <li><strong>Forever You (2021)</strong>: the system of recent education and relationships in campus</li>
+    <li><strong>F4 Thailand (2024)</strong>: how a persona can handle misundersting and bullying</li>
+    <li><strong>OppenHeimer (2023)</strong>: the mystery of the world and money</li>
+  </ol>
+</section>
